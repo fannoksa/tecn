@@ -1,0 +1,275 @@
+
+<h2 class="sr-only">اختبار تفاعلي – التقنية الرقمية – الصف الثاني ثانوي – أ. أفنان العريني</h2>
+
+<style>
+#qz{direction:rtl;font-family:var(--font-sans);max-width:620px;margin:0 auto;padding:0.5rem 0}
+.card{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:1.25rem}
+.prog-wrap{height:5px;background:var(--color-border-tertiary);border-radius:3px;overflow:hidden;margin-bottom:1rem}
+.prog-fill{height:100%;background:#0F6E56;border-radius:3px;transition:width .45s ease}
+.badge{display:inline-block;font-size:11px;padding:3px 10px;border-radius:var(--border-radius-md);margin-bottom:.75rem;font-weight:500}
+.q-text{font-size:15px;font-weight:500;color:var(--color-text-primary);line-height:1.65;margin-bottom:1.1rem}
+.opt{width:100%;text-align:right;padding:11px 14px;border-radius:var(--border-radius-md);border:0.5px solid var(--color-border-secondary);background:var(--color-background-primary);color:var(--color-text-primary);cursor:pointer;font-size:13.5px;margin-bottom:8px;display:block;line-height:1.5;font-family:var(--font-sans);transition:background .15s,border-color .15s}
+.opt:hover:not(:disabled){background:var(--color-background-secondary)}
+.opt.ok{background:#E1F5EE!important;border-color:#0F6E56!important;color:#085041!important;font-weight:500}
+.opt.no{background:#FCEBEB!important;border-color:#A32D2D!important;color:#791F1F!important}
+.tf-row{display:flex;gap:10px}
+.tf-b{flex:1;padding:13px;border-radius:var(--border-radius-md);border:0.5px solid var(--color-border-secondary);background:var(--color-background-primary);color:var(--color-text-primary);cursor:pointer;font-size:15px;font-weight:500;font-family:var(--font-sans);transition:background .15s}
+.tf-b:hover:not(:disabled){background:var(--color-background-secondary)}
+.tf-b.ok{background:#E1F5EE!important;border-color:#0F6E56!important;color:#085041!important}
+.tf-b.no{background:#FCEBEB!important;border-color:#A32D2D!important;color:#791F1F!important}
+.fb{margin-top:.75rem;padding:9px 13px;border-radius:var(--border-radius-md);font-size:13px;font-weight:500}
+.fb.ok{background:#E1F5EE;color:#085041;border:0.5px solid #5DCAA5}
+.fb.no{background:#FCEBEB;color:#791F1F;border:0.5px solid #F0997B}
+.nx-btn{margin-top:.9rem;width:100%;padding:11px;border-radius:var(--border-radius-md);border:none;background:#0F6E56;color:#fff;cursor:pointer;font-size:14px;font-weight:500;font-family:var(--font-sans);transition:opacity .15s}
+.nx-btn:hover{opacity:.88}
+.stat-n{font-size:28px;font-weight:500;color:var(--color-text-primary)}
+.stat-l{font-size:12px;color:var(--color-text-secondary);margin-top:2px}
+</style>
+
+<div id="qz">
+
+<div id="welcome">
+<div class="card" style="text-align:center;padding:2rem 1.25rem">
+  <div style="width:54px;height:54px;border-radius:50%;background:#E1F5EE;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem">
+    <i class="ti ti-device-laptop" style="font-size:26px;color:#0F6E56" aria-hidden="true"></i>
+  </div>
+  <h1 style="font-size:19px;font-weight:500;color:var(--color-text-primary);margin-bottom:3px">التقنية الرقمية</h1>
+  <p style="font-size:13px;color:var(--color-text-secondary);margin-bottom:2px">الصف الثاني ثانوي — الفصل الثالث</p>
+  <p style="font-size:12px;color:var(--color-text-secondary);margin-bottom:1.5rem">إعداد: أ. أفنان العريني — المتوسطة والثانوية برياض الخبراء</p>
+
+  <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:1.5rem">
+    <div style="background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:10px 8px;border:0.5px solid var(--color-border-tertiary)">
+      <i class="ti ti-palette" style="font-size:20px;color:#0F6E56;display:block;margin-bottom:5px" aria-hidden="true"></i>
+      <p style="font-size:11.5px;font-weight:500;color:var(--color-text-primary);margin-bottom:2px">التصميم الرسومي</p>
+      <p style="font-size:10.5px;color:var(--color-text-secondary)">10 أسئلة</p>
+    </div>
+    <div style="background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:10px 8px;border:0.5px solid var(--color-border-tertiary)">
+      <i class="ti ti-trending-up" style="font-size:20px;color:#185FA5;display:block;margin-bottom:5px" aria-hidden="true"></i>
+      <p style="font-size:11.5px;font-weight:500;color:var(--color-text-primary);margin-bottom:2px">التسويق الإلكتروني</p>
+      <p style="font-size:10.5px;color:var(--color-text-secondary)">4 أسئلة</p>
+    </div>
+    <div style="background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:10px 8px;border:0.5px solid var(--color-border-tertiary)">
+      <i class="ti ti-code" style="font-size:20px;color:#534AB7;display:block;margin-bottom:5px" aria-hidden="true"></i>
+      <p style="font-size:11.5px;font-weight:500;color:var(--color-text-primary);margin-bottom:2px">المواقع التفاعلية</p>
+      <p style="font-size:10.5px;color:var(--color-text-secondary)">12 سؤالاً</p>
+    </div>
+  </div>
+
+  <div style="display:flex;justify-content:center;gap:2.5rem;margin-bottom:1.75rem">
+    <div><div class="stat-n">26</div><div class="stat-l">سؤال</div></div>
+    <div style="width:0.5px;background:var(--color-border-tertiary)"></div>
+    <div><div class="stat-n">3</div><div class="stat-l">وحدات</div></div>
+    <div style="width:0.5px;background:var(--color-border-tertiary)"></div>
+    <div><div class="stat-n">∞</div><div class="stat-l">محاولات</div></div>
+  </div>
+
+  <button onclick="startQuiz()" style="width:100%;padding:13px;border-radius:var(--border-radius-md);border:none;background:#0F6E56;color:#fff;cursor:pointer;font-size:15px;font-weight:500;font-family:var(--font-sans)">
+    ابدأ الاختبار
+  </button>
+</div>
+</div>
+
+<div id="quiz-screen" style="display:none">
+  <div class="prog-wrap"><div class="prog-fill" id="prog" style="width:0%"></div></div>
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.7rem">
+    <span id="q-ctr" style="font-size:12.5px;color:var(--color-text-secondary)"></span>
+    <span id="q-sc" style="font-size:13px;font-weight:500;color:#0F6E56"></span>
+  </div>
+  <div class="card">
+    <div id="ubadge" class="badge"></div>
+    <div id="q-text" class="q-text"></div>
+    <div id="q-body"></div>
+    <div id="fb" class="fb" style="display:none"></div>
+    <button id="nx" class="nx-btn" onclick="nextQ()" style="display:none">السؤال التالي ←</button>
+  </div>
+</div>
+
+<div id="result-screen" style="display:none">
+<div class="card" style="text-align:center;padding:2rem 1.25rem">
+  <div id="r-icon" style="width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem"></div>
+  <h2 style="font-size:18px;font-weight:500;color:var(--color-text-primary);margin-bottom:.4rem" id="r-title"></h2>
+  <p style="font-size:13px;color:var(--color-text-secondary);margin-bottom:1.5rem">المتوسطة والثانوية برياض الخبراء</p>
+
+  <div style="display:flex;justify-content:center;gap:2rem;margin-bottom:1.5rem">
+    <div><div class="stat-n" id="rs"></div><div class="stat-l">نقطة</div></div>
+    <div style="width:0.5px;background:var(--color-border-tertiary)"></div>
+    <div><div class="stat-n" id="rp"></div><div class="stat-l">النسبة</div></div>
+    <div style="width:0.5px;background:var(--color-border-tertiary)"></div>
+    <div><div class="stat-n" id="rw"></div><div class="stat-l">خطأ</div></div>
+  </div>
+
+  <div id="unit-bars" style="margin-bottom:1.5rem;text-align:right"></div>
+
+  <div style="display:flex;gap:8px">
+    <button onclick="reviewMode()" style="flex:1;padding:11px;border-radius:var(--border-radius-md);border:0.5px solid var(--color-border-secondary);background:var(--color-background-secondary);color:var(--color-text-primary);cursor:pointer;font-size:13.5px;font-weight:500;font-family:var(--font-sans)">
+      مراجعة الإجابات
+    </button>
+    <button onclick="restart()" style="flex:1;padding:11px;border-radius:var(--border-radius-md);border:none;background:#0F6E56;color:#fff;cursor:pointer;font-size:13.5px;font-weight:500;font-family:var(--font-sans)">
+      إعادة الاختبار
+    </button>
+  </div>
+</div>
+</div>
+
+<div id="review-screen" style="display:none">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.75rem">
+    <h2 style="font-size:16px;font-weight:500;color:var(--color-text-primary)">مراجعة الإجابات</h2>
+    <button onclick="restart()" style="padding:6px 14px;border-radius:var(--border-radius-md);border:0.5px solid var(--color-border-secondary);background:var(--color-background-secondary);color:var(--color-text-primary);cursor:pointer;font-size:12.5px;font-family:var(--font-sans)">إعادة</button>
+  </div>
+  <div id="review-list"></div>
+</div>
+
+</div>
+
+<script>
+const Q=[
+{u:"الوحدة الأولى: التصميم الرسومي",t:"mcq",q:"اختيار عنوان جيد للإعلان الفعّال يجب:",o:["أن يشجع المتلقي على الرد على الرسالة","تضمينه في إعلاناتك مما يسمح لعملائك باستكشاف الشركة والحصول على التفاصيل","أن يثير الفضول ويدعو لاستكشاف المزيد من المعلومات بخصوص المنتج أو الخدمة","تضمين طرق الاتصال بالشركة للحصول على المزيد من المعلومات"],a:2},
+{u:"الوحدة الأولى: التصميم الرسومي",t:"mcq",q:"تصميم تغليف المنتج:",o:["يستخدم في التسويق من خلال استخدام الصور والأشكال والألوان التي تبرز هوية الشركة","يتطلب عناصر مثل الملصقات والمغلفات التي يتم إنشاؤها من خلال عمليات التصميم","يجمع بين مجموعة متنوعة من عناصر التصميم مثل التخطيط والصور والطباعة","يشير إلى عملية التصميم من أجل الطباعة فقط"],a:1},
+{u:"الوحدة الأولى: التصميم الرسومي",t:"mcq",q:"التباين كمبدأ في التصميم الرسومي:",o:["يقوم بمحاذاة جميع عناصر التصميم إلى الأعلى أو الأسفل أو المنتصف لإنشاء اتصال مرئي","يحقق التوازن البصري بين الأشكال والخطوط بطريقة تماثلية أو غير تماثلية","يؤكد على جوانب معينة لتسليط الضوء على الاختلافات بين عناصر التصميم","يستخدم في التسويق للعلامة التجارية وتعزيز قيمها"],a:2},
+{u:"الوحدة الأولى: التصميم الرسومي",t:"mcq",q:"أحد امتدادات الرسومات المتجهة الشائعة:",o:["PNG","GIF","JPG","AI"],a:3},
+{u:"الوحدة الأولى: التصميم الرسومي",t:"tf",q:"يعد التصميم الرسومي ابتكاراً احترافياً للتسويق.",a:true},
+{u:"الوحدة الأولى: التصميم الرسومي",t:"tf",q:"باستخدام أدوات التصميم الرسومي، يمكن إنشاء شعارات فقط.",a:false},
+{u:"الوحدة الأولى: التصميم الرسومي",t:"tf",q:"يعد الإعلان اتصالاً ثنائي الاتجاه بين المرسل والعميل ويتم التعبير عنه فقط بالوسائل الرقمية.",a:false},
+{u:"الوحدة الأولى: التصميم الرسومي",t:"tf",q:"الهدف من الإعلان هو إقناع المستهلكين المحتملين بشراء منتج معين.",a:true},
+{u:"الوحدة الأولى: التصميم الرسومي",t:"tf",q:"مثال على امتدادات الصور المتجهة (AI - SVG).",a:true},
+{u:"الوحدة الأولى: التصميم الرسومي",t:"tf",q:"تحافظ الرسومات النقطية على جودتها مع التكبير أو التصغير.",a:false},
+{u:"الوحدة الثانية: التسويق الإلكتروني",t:"mcq",q:"أداة تسويق ممتازة لتقوية العلاقات مع العملاء ومن خلالها يتم اطلاعهم على منتجات الشركة والخدمات:",o:["قنوات اليوتيوب","الرسائل الإخبارية","المدونات الصوتية","مخططات المعلومات الرسومية"],a:0},
+{u:"الوحدة الثانية: التسويق الإلكتروني",t:"mcq",q:"عروض رسومية عالية الوضوح خاصة بالبيانات، من الشائع نشرها على منصات مثل بينترست وانستغرام:",o:["قنوات اليوتيوب","الرسائل الإخبارية","المدونات الصوتية","مخططات المعلومات الرسومية"],a:3},
+{u:"الوحدة الثانية: التسويق الإلكتروني",t:"mcq",q:"عملية تسويق منتج أو خدمة باستخدام أشكال مختلفة عبر الوسائط الإلكترونية:",o:["التسويق","التسويق الهرمي","التسويق الإلكتروني","الإعلان الإلكتروني"],a:2},
+{u:"الوحدة الثانية: التسويق الإلكتروني",t:"mcq",q:"من مميزات الحسابات الاحترافية على منصة انستغرام:",o:["تعزيز المنشورات","التسويق عبر إنستغرام","زيادة عدد المتابعين","الخيار الأول والثاني معاً"],a:3},
+{u:"الوحدة الثالثة: المواقع التفاعلية والمستجيبة",t:"mcq",q:"ما الوسم الصحيح في HTML الذي يمكنك من كتابة مقطع جافا سكريبت؟",o:["<js>","<script>","<scripted>","<javascript>"],a:1},
+{u:"الوحدة الثالثة: المواقع التفاعلية والمستجيبة",t:"mcq",q:'ما الصيغة الصحيحة للرجوع إلى برنامج نصي خارجي باسم "example.js"؟',o:['<script name="example.js">','<script ref="example.js">','<script href="example.js">','<script src="example.js">'],a:3},
+{u:"الوحدة الثالثة: المواقع التفاعلية والمستجيبة",t:"mcq",q:'الصيغة الصحيحة لعرض "هذا مثال" في مربع التنبيه باستخدام جافا سكريبت:',o:['window.alert("هذا مثال");','msg("هذا مثال");','msgbox("هذا مثال");','alretbox("هذا مثال");'],a:0},
+{u:"الوحدة الثالثة: المواقع التفاعلية والمستجيبة",t:"mcq",q:"الوسم الصحيح لإنشاء دالة في جافا سكريبت باسم sayHello():",o:["Function :sayHello()","Function:= sayHello()","function sayHello() { }","Function=sayHello()"],a:2},
+{u:"الوحدة الثالثة: المواقع التفاعلية والمستجيبة",t:"mcq",q:"كيف يمكن استدعاء الدالة sayHello() في جافا سكريبت؟",o:["Function sayHello();","sayHello();","Call Function sayHello();","Call sayHello();"],a:1},
+{u:"الوحدة الثالثة: المواقع التفاعلية والمستجيبة",t:"mcq",q:'ناتج تنفيذ: a=8+"8"; document.write(a);',o:["16","خطأ في التحويل البرمجي","88","خطأ في وقت التشغيل"],a:2},
+{u:"الوحدة الثالثة: المواقع التفاعلية والمستجيبة",t:"mcq",q:'ناتج تنفيذ: //document.write("مرحبا");',o:["لا شيء","خطأ في التحويل البرمجي","مرحبا","//document.write"],a:0},
+{u:"الوحدة الثالثة: المواقع التفاعلية والمستجيبة",t:"mcq",q:"ما الوسم المستخدم في HTML لتعريف الجدول؟",o:["<tb>","<tl>","<tab>","<table>"],a:3},
+{u:"الوحدة الثالثة: المواقع التفاعلية والمستجيبة",t:"mcq",q:"ما الوسم المستخدم في HTML لإنشاء صف في الجدول؟",o:["<row>","<table-row>","<tablerow>","<tr>"],a:3},
+{u:"الوحدة الثالثة: المواقع التفاعلية والمستجيبة",t:"mcq",q:"حدد الجملة الصحيحة للوسم <th>:",o:["<th> لتعريف خلية في الجدول","بشكل افتراضي تكون المحتويات بين <th> و</th> غامقة ويتم توسيطها","بشكل افتراضي تكون المحتويات بين <th> و</th> عادية ومتمركزة","يحدد <th> صفوف الجدول"],a:1},
+{u:"الوحدة الثالثة: المواقع التفاعلية والمستجيبة",t:"tf",q:"يتكيف الموقع الإلكتروني التقليدي مع المتصفحات المختلفة في الأجهزة الذكية بغض النظر عن حجم شاشة الجهاز.",a:false},
+{u:"الوحدة الثالثة: المواقع التفاعلية والمستجيبة",t:"tf",q:"عند تصميم الصفحات الإلكترونية المستجيبة يمكننا استخدام النسب المئوية للصورة بدلاً من متغيرات العرض الثابتة.",a:true}
+];
+
+let cur=0,score=0,done=false,userAns=[],unitData={};
+
+function uColor(u){
+  if(u.includes("الأولى"))return{bg:"#E1F5EE",c:"#085041",bar:"#0F6E56"};
+  if(u.includes("الثانية"))return{bg:"#E6F1FB",c:"#0C447C",bar:"#185FA5"};
+  return{bg:"#EEEDFE",c:"#26215C",bar:"#534AB7"};
+}
+
+function startQuiz(){
+  cur=0;score=0;done=false;userAns=[];unitData={};
+  document.getElementById("welcome").style.display="none";
+  document.getElementById("quiz-screen").style.display="block";
+  renderQ();
+}
+
+function renderQ(){
+  const q=Q[cur];
+  const pct=Math.round((cur/Q.length)*100);
+  document.getElementById("prog").style.width=pct+"%";
+  document.getElementById("q-ctr").textContent="سؤال "+(cur+1)+" من "+Q.length;
+  document.getElementById("q-sc").textContent="النقاط: "+score;
+  const uc=uColor(q.u);
+  const ub=document.getElementById("ubadge");
+  ub.textContent=q.u;ub.style.background=uc.bg;ub.style.color=uc.c;
+  document.getElementById("q-text").textContent=q.q;
+  document.getElementById("fb").style.display="none";
+  document.getElementById("nx").style.display="none";
+  const body=document.getElementById("q-body");
+  if(q.t==="mcq"){
+    const letters=["أ","ب","ج","د"];
+    body.innerHTML=q.o.map((o,i)=>`<button class="opt" onclick="pickMCQ(${i})" id="o${i}">${letters[i]}) ${o}</button>`).join("");
+  }else{
+    body.innerHTML=`<div class="tf-row"><button class="tf-b" onclick="pickTF(true)" id="tft">✓ صحيحة</button><button class="tf-b" onclick="pickTF(false)" id="tff">✗ خاطئة</button></div>`;
+  }
+}
+
+function pickMCQ(i){
+  if(done)return;done=true;
+  const q=Q[cur];const ok=i===q.a;
+  document.querySelectorAll(".opt").forEach((b,idx)=>{
+    b.disabled=true;
+    if(idx===q.a)b.classList.add("ok");
+    else if(idx===i&&!ok)b.classList.add("no");
+  });
+  userAns.push({qi:cur,correct:ok,userPick:i});
+  finish(ok,q.o[q.a],q.u);
+}
+
+function pickTF(v){
+  if(done)return;done=true;
+  const q=Q[cur];const ok=v===q.a;
+  ["tft","tff"].forEach(id=>{document.getElementById(id).disabled=true;});
+  document.getElementById(v?"tft":"tff").classList.add(ok?"ok":"no");
+  if(!ok)document.getElementById(q.a?"tft":"tff").classList.add("ok");
+  userAns.push({qi:cur,correct:ok,userPick:v});
+  finish(ok,q.a?"صحيحة":"خاطئة",q.u);
+}
+
+function finish(ok,ans,u){
+  if(ok)score++;
+  if(!unitData[u])unitData[u]={c:0,t:0};
+  if(ok)unitData[u].c++;unitData[u].t++;
+  const fb=document.getElementById("fb");
+  fb.className="fb "+(ok?"ok":"no");
+  fb.textContent=ok?"✓ إجابة صحيحة! أحسنت":"✗ الإجابة الصحيحة: "+ans;
+  fb.style.display="block";
+  document.getElementById("nx").style.display="block";
+  document.getElementById("nx").textContent=cur<Q.length-1?"السؤال التالي ←":"عرض النتيجة →";
+  document.getElementById("q-sc").textContent="النقاط: "+score;
+}
+
+function nextQ(){
+  cur++;
+  if(cur>=Q.length){showResult();}else{done=false;renderQ();}
+}
+
+function showResult(){
+  document.getElementById("quiz-screen").style.display="none";
+  document.getElementById("result-screen").style.display="block";
+  const pct=Math.round((score/Q.length)*100);
+  const ri=document.getElementById("r-icon");
+  let grade,ic,icC,bg;
+  if(pct>=90){grade="ممتاز! أداء رائع";ic="ti-award";icC="#0F6E56";bg="#E1F5EE";}
+  else if(pct>=75){grade="جيد جداً! استمر";ic="ti-thumb-up";icC="#185FA5";bg="#E6F1FB";}
+  else if(pct>=60){grade="جيد، يمكنك التحسين";ic="ti-star";icC="#BA7517";bg="#FAEEDA";}
+  else{grade="تحتاج إلى مراجعة المادة";ic="ti-book";icC="#A32D2D";bg="#FCEBEB";}
+  ri.style.background=bg;
+  ri.innerHTML=`<i class="ti ${ic}" style="font-size:26px;color:${icC}" aria-hidden="true"></i>`;
+  document.getElementById("r-title").textContent=grade;
+  document.getElementById("rs").textContent=score+"/"+Q.length;
+  document.getElementById("rp").textContent=pct+"%";
+  document.getElementById("rw").textContent=(Q.length-score);
+  const bars=document.getElementById("unit-bars");
+  bars.innerHTML=Object.entries(unitData).map(([u,s])=>{
+    const uc=uColor(u);const up=Math.round((s.c/s.t)*100);
+    return`<div style="margin-bottom:10px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px"><span style="font-size:12.5px;color:var(--color-text-secondary)">${u}</span><span style="font-size:12.5px;font-weight:500;color:var(--color-text-primary)">${s.c}/${s.t}</span></div><div style="height:5px;background:var(--color-border-tertiary);border-radius:3px;overflow:hidden"><div style="height:100%;width:${up}%;background:${uc.bar};border-radius:3px"></div></div></div>`;
+  }).join("");
+}
+
+function reviewMode(){
+  document.getElementById("result-screen").style.display="none";
+  document.getElementById("review-screen").style.display="block";
+  const list=document.getElementById("review-list");
+  list.innerHTML=userAns.map((a,i)=>{
+    const q=Q[a.qi];const uc=uColor(q.u);
+    let ansText=q.t==="mcq"?q.o[a.correct?a.userPick:q.a]:(q.a?"صحيحة":"خاطئة");
+    return`<div style="background:var(--color-background-primary);border:0.5px solid ${a.correct?"#5DCAA5":"#F0997B"};border-radius:var(--border-radius-md);padding:12px 14px;margin-bottom:8px">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px">
+        <span class="badge" style="background:${uc.bg};color:${uc.c};font-size:10.5px">${q.u}</span>
+        <span style="font-size:12px;font-weight:500;color:${a.correct?"#0F6E56":"#A32D2D"}">${a.correct?"✓ صحيح":"✗ خطأ"}</span>
+      </div>
+      <p style="font-size:13px;font-weight:500;color:var(--color-text-primary);margin-bottom:6px">${i+1}. ${q.q}</p>
+      ${!a.correct?`<p style="font-size:12px;color:var(--color-text-secondary)">الإجابة الصحيحة: <span style="color:#0F6E56;font-weight:500">${q.t==="mcq"?q.o[q.a]:(q.a?"صحيحة":"خاطئة")}</span></p>`:""}
+    </div>`;
+  }).join("");
+}
+
+function restart(){
+  ["quiz-screen","result-screen","review-screen"].forEach(id=>document.getElementById(id).style.display="none");
+  document.getElementById("welcome").style.display="block";
+}
+</script>
